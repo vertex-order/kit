@@ -29,7 +29,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "test -f \"$CLAUDE_PROJECT_DIR/scripts/capture-hook.py\" && python3 -I -X utf8 \"$CLAUDE_PROJECT_DIR/scripts/capture-hook.py\" || true"
+            "command": "test -f \"$CLAUDE_PROJECT_DIR/../_captures/capture-hook.py\" && python3 -I -X utf8 \"$CLAUDE_PROJECT_DIR/../_captures/capture-hook.py\" || true"
           }
         ]
       }

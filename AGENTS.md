@@ -77,21 +77,21 @@ The user loses track when several things are open at once. Keep them in
   recommendation). After the answer, remove it from the file and present the
   next one.
 - A group of URLs for the user to save is one question (numbered list, at
-  most 5 per group; see [docs/capture.md](docs/capture.md)).
+  most 5 per group; see `../_captures/CAPTURE.md`).
 - The file is the source of truth: when asked "what's open", read it, do not
   recall from the chat.
 
 ## Before any web or API fetch
 
-- Read [docs/capture.md](docs/capture.md), then
-  `python3 -I -X utf8 scripts/capture.py lookup <url>` **before** WebFetch,
-  curl, a MediaWiki/Wayback request or any parser download. A HIT or a
-  BLOCKED means: do not fetch.
+- Read `../_captures/CAPTURE.md`, then run
+  `python3 -I -X utf8 ../_captures/capture.py lookup <url>` **before**
+  WebFetch, curl, a wiki or other API request, or a Wayback request. A HIT or
+  a BLOCKED means: do not fetch.
 - Store every fetch (`capture.py fetch` / `save`), failures included.
-  Re-fetching burns quotas and risks banning the user's residential IP.
-- The cache is `../_captures/`, outside git. When the user pastes a filename
-  saved in `_captures/_user/`, run `capture.py ingest "<filename>"` without
-  being asked.
+- When the user pastes a filename saved in `../_captures/_inbox/`, run
+  `capture.py ingest "<filename>"` without being asked.
+- The cache is a separate, self-contained folder (tool, rules, setup:
+  `../_captures/README.md`); nothing about it is vendored into repos.
 
 ## The one rule that bites
 
