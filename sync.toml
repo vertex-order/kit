@@ -136,7 +136,7 @@ paths = [
 
 [subscribe.platforms]
 repo = "vertex-order/platforms"
-ref = "b449f3b0d3610fb957704e89b100e860b7987352"
+ref = "4a534b7f649c22bd9f76ddba3e8522362d37675a"
 paths = [
   "site/PlatformIcon.dc.html",
   "site/data/platform-icons.js",
