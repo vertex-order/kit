@@ -15,9 +15,9 @@
     "@action-validator/core": "0.6.0",
     "@taplo/cli": "0.7.0",
     "ajv-cli": "5.0.0",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "prettier": "3.10.3",
-    "stylelint": "18.2.0",
+    "stylelint": "18.3.0",
     "stylelint-config-recommended": "19.1.0"
   }
 }
